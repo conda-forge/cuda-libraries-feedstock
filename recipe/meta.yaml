@@ -1,4 +1,4 @@
-{% set version = "13.5.0" %}
+{% set version = "13.5.1" %}
 
 package:
   name: cuda-libraries
@@ -14,21 +14,21 @@ build:
 
 requirements:
   run:
-    - cuda-cudart 13.5.37
-    - cuda-nvrtc 13.5.37
-    - cuda-opencl 13.5.25    # [linux64 or win]
-    - libcublas 13.10.0.20
-    - libcudla 13.5.25     # [(linux and aarch64) or (win and arm64)]
-    - libcufft 12.5.0.14
-    - libcufile 1.20.0.107       # [linux]
-    - libcuobjclient 1.4.0.107  # [linux64 or aarch64]
-    - libcurand 10.4.5.25
-    - libcusolver 12.4.1.2
-    - libcusparse 12.9.4.2
-    - libnpp 13.2.0.93
-    - libnvfatbin 13.5.37
-    - libnvjitlink 13.5.37
-    - libnvjpeg 13.3.2.43
+    - cuda-cudart 13.5.76
+    - cuda-nvrtc 13.5.79
+    - cuda-opencl 13.5.76    # [linux64 or win]
+    - libcublas 13.11.0.59
+    - libcudla 13.5.76     # [(linux and aarch64) or (win and arm64)]
+    - libcufft 12.5.0.65
+    - libcufile 1.20.1.14       # [linux]
+    - libcuobjclient 1.4.0.109  # [linux64 or aarch64]
+    - libcurand 10.4.5.76
+    - libcusolver 12.4.2.4
+    - libcusparse 12.9.8.2
+    - libnpp 13.3.0.6
+    - libnvfatbin 13.5.76
+    - libnvjitlink 13.5.79
+    - libnvjpeg 13.3.3.94
 
 test:
   commands:
